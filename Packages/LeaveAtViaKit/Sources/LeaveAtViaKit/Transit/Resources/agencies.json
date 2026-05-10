@@ -1,0 +1,198 @@
+[
+  {
+    "id": "MTA_NYCT",
+    "name": "MTA New York City Transit",
+    "obaBaseURL": null,
+    "gtfsrtTripUpdatesURL": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/nyct%2Fgtfs",
+    "gtfsrtAlertsURL": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/nyct%2Fgtfs-alerts",
+    "requiresAPIKey": false,
+    "coverageBounds": {
+      "minLat": 40.4774,
+      "maxLat": 40.9176,
+      "minLon": -74.2591,
+      "maxLon": -73.7004
+    }
+  },
+  {
+    "id": "MTA_NYCT_ACE",
+    "name": "MTA NYC Transit (A/C/E lines)",
+    "obaBaseURL": null,
+    "gtfsrtTripUpdatesURL": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/nyct%2Fgtfs-ace",
+    "gtfsrtAlertsURL": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/nyct%2Fgtfs-alerts",
+    "requiresAPIKey": false,
+    "coverageBounds": {
+      "minLat": 40.4774,
+      "maxLat": 40.9176,
+      "minLon": -74.2591,
+      "maxLon": -73.7004
+    }
+  },
+  {
+    "id": "MTA_NYCT_NQRW",
+    "name": "MTA NYC Transit (N/Q/R/W lines)",
+    "obaBaseURL": null,
+    "gtfsrtTripUpdatesURL": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/nyct%2Fgtfs-nqrw",
+    "gtfsrtAlertsURL": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/nyct%2Fgtfs-alerts",
+    "requiresAPIKey": false,
+    "coverageBounds": {
+      "minLat": 40.4774,
+      "maxLat": 40.9176,
+      "minLon": -74.2591,
+      "maxLon": -73.7004
+    }
+  },
+  {
+    "id": "MTA_NYCT_BDFM",
+    "name": "MTA NYC Transit (B/D/F/M lines)",
+    "obaBaseURL": null,
+    "gtfsrtTripUpdatesURL": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/nyct%2Fgtfs-bdfm",
+    "gtfsrtAlertsURL": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/nyct%2Fgtfs-alerts",
+    "requiresAPIKey": false,
+    "coverageBounds": {
+      "minLat": 40.4774,
+      "maxLat": 40.9176,
+      "minLon": -74.2591,
+      "maxLon": -73.7004
+    }
+  },
+  {
+    "id": "MTA_NYCT_L",
+    "name": "MTA NYC Transit (L line)",
+    "obaBaseURL": null,
+    "gtfsrtTripUpdatesURL": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/nyct%2Fgtfs-l",
+    "gtfsrtAlertsURL": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/nyct%2Fgtfs-alerts",
+    "requiresAPIKey": false,
+    "coverageBounds": {
+      "minLat": 40.4774,
+      "maxLat": 40.9176,
+      "minLon": -74.2591,
+      "maxLon": -73.7004
+    }
+  },
+  {
+    "id": "MTA_NYCT_G",
+    "name": "MTA NYC Transit (G line)",
+    "obaBaseURL": null,
+    "gtfsrtTripUpdatesURL": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/nyct%2Fgtfs-g",
+    "gtfsrtAlertsURL": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/nyct%2Fgtfs-alerts",
+    "requiresAPIKey": false,
+    "coverageBounds": {
+      "minLat": 40.4774,
+      "maxLat": 40.9176,
+      "minLon": -74.2591,
+      "maxLon": -73.7004
+    }
+  },
+  {
+    "id": "MTA_NYCT_JZ",
+    "name": "MTA NYC Transit (J/Z lines)",
+    "obaBaseURL": null,
+    "gtfsrtTripUpdatesURL": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/nyct%2Fgtfs-jz",
+    "gtfsrtAlertsURL": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/nyct%2Fgtfs-alerts",
+    "requiresAPIKey": false,
+    "coverageBounds": {
+      "minLat": 40.4774,
+      "maxLat": 40.9176,
+      "minLon": -74.2591,
+      "maxLon": -73.7004
+    }
+  },
+  {
+    "id": "MTA_NYCT_7",
+    "name": "MTA NYC Transit (7 line)",
+    "obaBaseURL": null,
+    "gtfsrtTripUpdatesURL": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/nyct%2Fgtfs-7",
+    "gtfsrtAlertsURL": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/nyct%2Fgtfs-alerts",
+    "requiresAPIKey": false,
+    "coverageBounds": {
+      "minLat": 40.4774,
+      "maxLat": 40.9176,
+      "minLon": -74.2591,
+      "maxLon": -73.7004
+    }
+  },
+  {
+    "id": "MTA_NYCT_SIR",
+    "name": "MTA Staten Island Railway",
+    "obaBaseURL": null,
+    "gtfsrtTripUpdatesURL": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/nyct%2Fgtfs-si",
+    "gtfsrtAlertsURL": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/nyct%2Fgtfs-alerts",
+    "requiresAPIKey": false,
+    "coverageBounds": {
+      "minLat": 40.4774,
+      "maxLat": 40.65,
+      "minLon": -74.2591,
+      "maxLon": -74.05
+    }
+  },
+  {
+    "id": "MTA_BUS",
+    "name": "MTA Bus Company",
+    "obaBaseURL": null,
+    "gtfsrtTripUpdatesURL": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/mta%2Fgtfs-bus",
+    "gtfsrtAlertsURL": "https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/nyct%2Fgtfs-alerts",
+    "requiresAPIKey": false,
+    "coverageBounds": {
+      "minLat": 40.4774,
+      "maxLat": 40.9176,
+      "minLon": -74.2591,
+      "maxLon": -73.7004
+    }
+  },
+  {
+    "id": "BART",
+    "name": "Bay Area Rapid Transit",
+    "obaBaseURL": null,
+    "gtfsrtTripUpdatesURL": "https://api.bart.gov/gtfsrt/tripupdate.aspx",
+    "gtfsrtAlertsURL": "https://api.bart.gov/gtfsrt/alerts.aspx",
+    "requiresAPIKey": false,
+    "coverageBounds": {
+      "minLat": 37.4,
+      "maxLat": 38.0,
+      "minLon": -122.5,
+      "maxLon": -121.9
+    }
+  },
+  {
+    "id": "MBTA",
+    "name": "Massachusetts Bay Transportation Authority",
+    "obaBaseURL": null,
+    "gtfsrtTripUpdatesURL": "https://cdn.mbta.com/realtime/TripUpdates.pb",
+    "gtfsrtAlertsURL": "https://cdn.mbta.com/realtime/Alerts.pb",
+    "requiresAPIKey": false,
+    "coverageBounds": {
+      "minLat": 41.9,
+      "maxLat": 42.7,
+      "minLon": -71.5,
+      "maxLon": -70.6
+    }
+  },
+  {
+    "id": "CTA",
+    "name": "Chicago Transit Authority",
+    "obaBaseURL": null,
+    "gtfsrtTripUpdatesURL": "https://www.transitchicago.com/downloads/sch_data/google_transit.zip",
+    "gtfsrtAlertsURL": null,
+    "requiresAPIKey": true,
+    "coverageBounds": {
+      "minLat": 41.6,
+      "maxLat": 42.1,
+      "minLon": -88.0,
+      "maxLon": -87.5
+    }
+  },
+  {
+    "id": "KING_COUNTY_METRO",
+    "name": "King County Metro",
+    "obaBaseURL": "https://api.pugetsound.onebusaway.org",
+    "gtfsrtTripUpdatesURL": null,
+    "gtfsrtAlertsURL": null,
+    "requiresAPIKey": false,
+    "coverageBounds": {
+      "minLat": 47.2,
+      "maxLat": 47.8,
+      "minLon": -122.5,
+      "maxLon": -121.8
+    }
+  }
+]
